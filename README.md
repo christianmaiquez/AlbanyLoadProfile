@@ -9,7 +9,7 @@ When is electricity demand highest at Albany, and how long do peaks last?
 - At 6:30 pm, average demand was about 78% higher in July than February
 - Demand was above 175 MW only about 3% of the time
 
-![Load duration curve](load_curve.png)
+![Load duration curve](loadcurve.png)
 ![Average demand heatmap](heatmap.png)
 
 ## Skills demonstrated
